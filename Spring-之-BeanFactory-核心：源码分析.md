@@ -32,7 +32,7 @@
 
 ### **二、IOC的始祖——BeanFactory**
 
-　　来看一下BeanFactory的源码，这么牛逼哄哄的接口就不折叠了吧：
+　　来看一下BeanFactory的源码：
 
 ```java
 package org.springframework.beans.factory;
